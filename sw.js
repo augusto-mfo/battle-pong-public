@@ -7,11 +7,11 @@
 // new cache; it waits until the page asks it to take over (see src/pwa.ts), so
 // an update never swaps files under a match in progress.
 
-const VERSION = '3b6003786c78'
+const VERSION = 'ab2afe58ba3e'
 const PRECACHE = [
   "apple-touch-icon.png",
-  "assets/index-BEvpyPPG.css",
-  "assets/index-Bgb6SHr7.js",
+  "assets/index-CP7qwUuA.js",
+  "assets/index-voi8XjI2.css",
   "favicon.ico",
   "favicon.svg",
   "icon-192.png",
